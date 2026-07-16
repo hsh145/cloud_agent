@@ -1,7 +1,6 @@
 """
- * 小滴课堂,愿景：让技术不再难学
- * @Remark 有问题联系我【xdclass68】
- * 源码-笔记-技术交流群,官网 https://xdclass.net
+产品咨询 Agent：解答云产品（ECS/RDS 等）的功能、规格、价格等咨询问题。
+通过 MCP 工具查询 MySQL 产品目录和 Neo4j 知识图谱中的产品关联信息。
 """
 import os
 from dotenv import load_dotenv

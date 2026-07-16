@@ -1,7 +1,7 @@
 """
- * 小滴课堂,愿景：让技术不再难学
- * @Remark 有问题联系我【xdclass68】
- * 源码-笔记-技术交流群,官网 https://xdclass.net
+消费解读 Agent（FinOps）：对账单数据进行深度分析和可视化解读。
+接收 Billing Agent 查询到的账单结果，生成消费趋势、用量分析和
+成本优化建议。
 """
 import os
 import json

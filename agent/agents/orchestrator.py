@@ -1,7 +1,6 @@
 """
- * 小滴课堂,愿景：让技术不再难学
- * @Remark 有问题联系我【xdclass68】
- * 源码-笔记-技术交流群,官网 https://xdclass.net
+Orchestrator Agent：多智能体编排引擎，负责解析用户意图并按业务域
+将请求路由到对应的专家 Agent（产品咨询/账单查询/选型推荐/消费解读）。
 """
 import os
 from typing import Dict, Any

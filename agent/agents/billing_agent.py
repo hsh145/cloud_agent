@@ -1,7 +1,7 @@
 """
- * 小滴课堂,愿景：让技术不再难学
- * @Remark 有问题联系我【xdclass68】
- * 源码-笔记-技术交流群,官网 https://xdclass.net
+账单查询 Agent：负责查询用户订单、消费明细和账单信息。
+通过 MCP 工具调用 MySQL 数据库，UserIdInjector 拦截器确保每次查询
+只返回当前用户的账单数据，防止提示注入导致的越权查询。
 """
 import os
 import json

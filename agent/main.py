@@ -7,12 +7,6 @@
     python main.py                    # 交互模式
     python main.py --query "什么是VPC"  # 单次查询模式
 """
-
-"""
- * 小滴课堂,愿景：让技术不再难学
- * @Remark 有问题联系我【xdclass68】
- * 源码-笔记-技术交流群,官网 https://xdclass.net
-"""
 import fix_imports  # noqa: F401 — langchain 1.x → 0.x 兼容层，必须在其他导入之前加载
 
 import argparse
